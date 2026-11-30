@@ -3,29 +3,104 @@ import {
   ArrowUpRight, ArrowRight, Check, CheckCircle2, ChevronDown, ChevronUp,
   ShieldCheck, Mail, Target, Palette, BarChart3, Settings2, Menu, X,
   Sparkles, LockKeyhole, Clock3, MessageCircle, Send, Instagram, Linkedin,
-  Globe2, Workflow, BadgeCheck
+  Globe2, Workflow, BadgeCheck,Code2,Smartphone,ShoppingCart,Cloud,Database, Monitor
 } from "lucide-react";
 
 const services = [
-  { icon: Target, number: "01", title: "Campaign planning", desc: "A clear campaign plan built around your audience, purpose, timing and measurable goals." },
-  { icon: Palette, number: "02", title: "Email design & templates", desc: "Responsive, on-brand email layouts designed to look polished across desktop and mobile." },
-  { icon: Settings2, number: "03", title: "Campaign setup & management", desc: "Practical setup, testing, scheduling and campaign coordination—with clear checkpoints." },
-  { icon: BarChart3, number: "04", title: "Reporting & optimisation", desc: "Understand campaign outcomes through useful reporting and thoughtful next-step recommendations." }
+  {
+    icon: Monitor,
+    number: "01",
+    title: "Website Development",
+    desc: "Modern, responsive and high-performance websites designed to strengthen your brand and grow your online presence."
+  },
+  {
+    icon: Smartphone,
+    number: "02",
+    title: "Mobile App Development",
+    desc: "Feature-rich Android, iOS and cross-platform applications built to deliver seamless experiences across devices."
+  },
+  {
+    icon: Code2,
+    number: "03",
+    title: "Custom Software Development",
+    desc: "Tailored software, business automation systems, management portals and custom solutions built around your requirements."
+  },
+  {
+    icon: ShoppingCart,
+    number: "04",
+    title: "E-commerce Solutions",
+    desc: "Powerful online stores and multivendor marketplaces with payment integration, inventory management and scalable architecture."
+  },
+  {
+    icon: Cloud,
+    number: "05",
+    title: "Cloud & IT Solutions",
+    desc: "Cloud deployment, server configuration, hosting, database management, integrations and reliable technical infrastructure."
+  },
+  {
+    icon: Mail,
+    number: "06",
+    title: "Email Marketing Solutions",
+    desc: "Professionally designed email campaigns, responsive templates, campaign management and performance reporting."
+  }
 ];
 
 const steps = [
-  ["01", "Understand", "We learn about your organisation, audience, goals and the message you want to share."],
-  ["02", "Prepare", "We review the permission basis, clean the campaign data and prepare the email experience."],
-  ["03", "Test", "We check rendering, links, sender identity and campaign details before launch."],
-  ["04", "Learn", "We share the available results and identify practical improvements for the next campaign."]
+  [
+    "01",
+    "Discover",
+    "We understand your business, requirements, challenges and objectives to identify the right technology solution."
+  ],
+  [
+    "02",
+    "Plan & Design",
+    "We create a clear project roadmap, define the technical approach and design an experience aligned with your vision."
+  ],
+  [
+    "03",
+    "Develop & Deliver",
+    "Our development process focuses on functionality, quality, performance, security and thorough testing."
+  ],
+  [
+    "04",
+    "Support & Grow",
+    "We provide ongoing assistance, maintenance and improvements to help your digital solution evolve with your business."
+  ]
 ];
 
 const faqs = [
-  ["What does Krishna Technologies do?", "We provide managed email campaign support, including planning, email design, campaign setup and reporting. The exact scope is agreed before work begins."],
-  ["Can you design a custom email template?", "Yes. We can create a responsive email template aligned with your brand, campaign objective and content."],
-  ["Do you work with purchased or scraped email lists?", "No. We work with permission-based audiences. We do not send campaigns to purchased, scraped or otherwise non-consensual lists."],
-  ["Can you guarantee inbox placement or open rates?", "No responsible provider can guarantee inbox placement, opens or sales. Results depend on list quality, consent, sender reputation, content and recipient behaviour."],
-  ["How do I get a quote?", "Share your organisation, campaign objective, approximate audience size and timeline through the contact form. We will review the details and discuss a suitable scope."]
+  [
+    "What services does Krishna Technologies provide?",
+    "We offer website development, mobile app development, custom software development, e-commerce solutions, cloud and IT services, and managed email marketing solutions."
+  ],
+  [
+    "Can you develop a website for my business?",
+    "Yes. We develop responsive business websites, corporate websites, landing pages, e-commerce websites and custom web applications based on your requirements."
+  ],
+  [
+    "Do you develop Android and iOS applications?",
+    "Yes. We develop mobile applications, including cross-platform solutions, designed around your business requirements and target audience."
+  ],
+  [
+    "Can you build custom business management software?",
+    "Yes. We can develop tailored business applications, administrative dashboards, management portals, automation systems and other custom software."
+  ],
+  [
+    "Do you provide e-commerce and marketplace development?",
+    "Yes. We build online stores and multivendor marketplace solutions with features such as product management, seller dashboards, order processing and payment gateway integration."
+  ],
+  [
+    "Do you provide hosting and technical support?",
+    "Yes. Depending on the project scope, we can assist with deployment, cloud infrastructure, hosting, server configuration, maintenance and technical support."
+  ],
+  [
+    "Can you also manage email marketing campaigns?",
+    "Yes. We provide email campaign planning, responsive email template design, campaign management and reporting. We work with permission-based audiences."
+  ],
+  [
+    "How can I get a project quotation?",
+    "Share your project requirements, business details, expected timeline and budget through our contact form. Our team will review your requirements and discuss a suitable proposal."
+  ]
 ];
 
 function Logo() {
@@ -49,7 +124,7 @@ function App() {
       `Name: ${form.name}\nEmail: ${form.email}\nOrganisation: ${form.organisation}\n\nCampaign details:\n${form.message}`
     );
     // Replace this address with your official business inbox before publishing.
-    window.location.href = `mailto:hello@krishnaatechnologies.cloud?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:admin@krishnaatechnologies.cloud?subject=${subject}&body=${body}`;
     setSubmitted(true);
   };
 
@@ -76,13 +151,31 @@ function App() {
         <div className="hero-grid" />
         <div className="container hero-inner">
           <div className="hero-copy">
-            <div className="eyebrow"><span className="eyebrow-line" /> KRISHNA TECHNOLOGIES <span className="eyebrow-pill">EMAIL CAMPAIGN PARTNER</span></div>
-            <h1>Make every email<br/><span>worth opening.</span></h1>
-            <p className="hero-lead">We help organisations communicate with their audiences through thoughtfully planned, beautifully designed and responsibly managed email campaigns.</p>
-            <div className="hero-actions">
-              <a className="btn btn-primary" href="#contact">Discuss your campaign <ArrowUpRight size={18}/></a>
-              <a className="text-link" href="#services">Explore what we do <ArrowRight size={17}/></a>
-            </div>
+            <div className="eyebrow">
+  <span className="eyebrow-line" />
+  KRISHNA TECHNOLOGIES
+  <span className="eyebrow-pill">YOUR DIGITAL GROWTH PARTNER</span>
+</div>
+
+<h1>
+  Technology that<br />
+  <span>moves you forward.</span>
+</h1>
+
+<p className="hero-lead">
+  We build powerful websites, innovative mobile applications,
+  intelligent software solutions and digital experiences that
+  help businesses innovate, grow and succeed in a connected world.
+</p>
+
+<div className="hero-actions">
+  <a className="btn btn-primary" href="#contact">
+    Start your project <ArrowUpRight size={18} />
+  </a>
+  <a className="text-link" href="#services">
+    Explore our services <ArrowRight size={17} />
+  </a>
+</div>
             <div className="hero-assurance">
               <div className="assurance-icon"><ShieldCheck size={18}/></div>
               <div><b>Permission-first approach</b><span>We prioritise consent, transparency and recipient choice.</span></div>
@@ -90,18 +183,18 @@ function App() {
           </div>
           <div className="hero-visual" aria-label="Illustration of a professionally designed email campaign">
             <div className="visual-orbit orbit-one" /><div className="visual-orbit orbit-two" />
-            <div className="float-chip chip-top"><span className="chip-dot green" /> Campaign checked</div>
+            <div className="float-chip chip-top"><span className="chip-dot green" /> Quality checked</div>
             <div className="mail-window">
-              <div className="window-top"><div className="window-dots"><i/><i/><i/></div><span>CAMPAIGN PREVIEW</span><span className="window-lock"><LockKeyhole size={12}/> SECURE</span></div>
+              <div className="window-top"><div className="window-dots"><i/><i/><i/></div><span>PROJECT PREVIEW</span><span className="window-lock"><LockKeyhole size={12}/> SECURE</span></div>
               <div className="mail-toolbar"><span className="avatar">K</span><div><b>Krishna Technologies</b><small>campaign@yourdomain.com</small></div><span className="mail-date">Today</span></div>
               <div className="mail-content">
-                <div className="mail-banner"><span className="mail-kicker">A NOTE FROM YOUR TEAM</span><strong>Good communication<br/>starts with trust.</strong><div className="banner-orb" /></div>
+                <div className="mail-banner"><span className="mail-kicker">YOUR DIGITAL PARTNER</span><strong>Ideas become<br/>powerful digital experiences.</strong><div className="banner-orb" /></div>
                 <div className="mail-lines"><i/><i/><i/></div>
-                <div className="mail-button">Explore the update <ArrowUpRight size={13}/></div>
-                <div className="mail-footer">You’re receiving this because you opted in.<br/><u>Unsubscribe</u> · Privacy</div>
+                <div className="mail-button">Explore our solutions <ArrowUpRight size={13}/></div>
+                <div className="mail-footer">Building technology for a better tomorrow.<br/><u>Unsubscribe</u> · Privacy</div>
               </div>
             </div>
-            <div className="float-chip chip-bottom"><span className="chip-icon"><Check size={13}/></span> Tested before sending</div>
+            <div className="float-chip chip-bottom"><span className="chip-icon"><Check size={13}/></span> Built with care</div>
             <div className="visual-caption"><span className="caption-star">✳</span><span>Clarity in every detail</span></div>
           </div>
         </div>
@@ -119,10 +212,21 @@ function App() {
 
       <section className="section services-section" id="services">
         <div className="container">
-          <div className="section-heading">
-            <div><span className="section-kicker">WHAT WE CAN HELP WITH</span><h2>Good campaigns are<br/><em>never just a send button.</em></h2></div>
-            <p>From the first idea to the final report, we bring the moving parts together so your team can focus on the people you want to reach.</p>
-          </div>
+        <div className="section-heading">
+  <div>
+    <span className="section-kicker">OUR TECHNOLOGY EXPERTISE</span>
+    <h2>
+      Everything you need<br />
+      <em>to build and grow digitally.</em>
+    </h2>
+  </div>
+
+  <p>
+    From your first business website to advanced mobile applications
+    and enterprise software, we deliver technology solutions that
+    simplify operations, strengthen your brand and create opportunities.
+  </p>
+</div>
           <div className="service-grid">
             {services.map(({icon: Icon, number, title, desc}) => <article className="service-card" key={number}>
               <div className="service-top"><span>{number} / SERVICE</span><span className="service-icon"><Icon size={21}/></span></div>
@@ -142,12 +246,42 @@ function App() {
           <div className="about-copy">
             <span className="section-kicker light">A LITTLE ABOUT US</span>
             <h2>Technology should make<br/><em>communication more human.</em></h2>
-            <p>Krishna Technologies is built around a simple idea: the right message, sent thoughtfully, can create a meaningful connection. We combine practical campaign execution with a strong focus on transparency, audience respect and a professional experience.</p>
+            <p>
+  Krishna Technologies is a technology and IT solutions company
+  committed to helping businesses turn ideas into impactful digital
+  products. We bring together creativity, engineering and practical
+  technology expertise to deliver websites, mobile applications,
+  custom software, e-commerce platforms, cloud solutions and
+  digital communication services.
+
+  Our focus is simple: understand your challenges, build the right
+  solution and create technology that delivers lasting value.
+</p>
             <div className="about-points">
-              <div><CheckCircle2/><span><b>Honest expectations</b><small>We explain what is included and what cannot be guaranteed.</small></span></div>
-              <div><CheckCircle2/><span><b>Audience respect</b><small>We support consent-based lists and clear unsubscribe options.</small></span></div>
-              <div><CheckCircle2/><span><b>Careful execution</b><small>We review campaign details before they go live.</small></span></div>
-            </div>
+  <div>
+    <CheckCircle2 />
+    <span>
+      <b>Innovation-driven solutions</b>
+      <small>Modern technologies and thoughtful digital experiences.</small>
+    </span>
+  </div>
+
+  <div>
+    <CheckCircle2 />
+    <span>
+      <b>Quality-focused development</b>
+      <small>Reliable, secure and scalable solutions built with care.</small>
+    </span>
+  </div>
+
+  <div>
+    <CheckCircle2 />
+    <span>
+      <b>Long-term partnership</b>
+      <small>Technical assistance and continued support as you grow.</small>
+    </span>
+  </div>
+</div>
             <a className="btn btn-outline" href="#contact">Get to know us <ArrowUpRight size={17}/></a>
           </div>
         </div>
@@ -168,10 +302,30 @@ function App() {
 
       <section className="commitment-section">
         <div className="container commitment-inner">
-          <div className="commitment-icon"><ShieldCheck size={27}/></div>
-          <div><span className="section-kicker light">OUR COMMITMENT</span><h2>Trust is earned before<br/>the campaign is sent.</h2><p>We do not work with purchased or scraped email lists. Campaigns should be sent to people who have a valid reason to hear from you, with a clear way to opt out.</p></div>
-          <div className="commitment-list"><span><Check/> Permission-based audiences</span><span><Check/> Sender identity and test checks</span><span><Check/> Clear unsubscribe experience</span><span><Check/> Transparent reporting</span></div>
-        </div>
+  <div className="commitment-icon">
+    <ShieldCheck size={27} />
+  </div>
+
+  <div>
+    <span className="section-kicker light">OUR COMMITMENT</span>
+    <h2>
+      Your vision deserves<br />
+      technology that delivers.
+    </h2>
+    <p>
+      Every business has unique challenges. We focus on understanding
+      your goals and delivering practical, reliable and future-ready
+      technology solutions that make a measurable difference.
+    </p>
+  </div>
+
+  <div className="commitment-list">
+    <span><Check /> Business-focused solutions</span>
+    <span><Check /> Modern and scalable technology</span>
+    <span><Check /> Transparent project communication</span>
+    <span><Check /> Dedicated technical support</span>
+  </div>
+</div>
       </section>
 
       <section className="section faq-section" id="faq">
@@ -188,18 +342,32 @@ function App() {
         <div className="container contact-grid">
           <div className="contact-copy">
             <span className="section-kicker light">LET’S START A CONVERSATION</span>
-            <h2>Have a campaign<br/>in mind?</h2>
-            <p>Tell us a little about your organisation and what you’re looking to achieve. We’ll get back to you to discuss the next step.</p>
+            <h2>Have an idea?<br/>Let's build it.</h2>
+            <p>
+            Whether you need a website, mobile application, custom software,
+            e-commerce platform or digital marketing support, tell us about
+           your requirements. Let's discuss how we can bring your ideas to life.
+          </p>
             <div className="contact-detail"><span><Mail size={17}/></span><div><small>EMAIL US</small><b>admin@krishnaatechnologies.cloud</b></div></div>
             <div className="contact-detail"><span><Globe2 size={17}/></span><div><small>WEBSITE</small><b>https://krishnaatechnologies.cloud/</b></div></div>
             <p className="contact-small">Replace the contact details above with your verified business contact information before publishing.</p>
           </div>
           <form className="contact-form" onSubmit={submit}>
-            <div className="form-heading"><span>YOUR ENQUIRY</span><span className="form-secure"><LockKeyhole size={13}/> PRIVATE & DIRECT</span></div>
+            <div className="form-heading"><span>YOUR PROJECT ENQUIRY</span><span className="form-secure"><LockKeyhole size={13}/> PRIVATE & DIRECT</span></div>
             <label>Your name<input name="name" value={form.name} onChange={update} placeholder="How should we address you?" required /></label>
             <label>Work email<input type="email" name="email" value={form.email} onChange={update} placeholder="you@company.com" required /></label>
             <label>Organisation <span className="optional">(optional)</span><input name="organisation" value={form.organisation} onChange={update} placeholder="Your company or institution" /></label>
-            <label>Tell us about your campaign<textarea name="message" value={form.message} onChange={update} placeholder="Your goals, audience, timeline and any questions..." rows="4" required /></label>
+             <label>
+           Tell us about your project
+          <textarea
+           name="message"
+           value={form.message}
+           onChange={update}
+           placeholder="Describe your project, required services, goals, budget and timeline..."
+          rows="4"
+          required
+           />
+          </label>
             <button className="btn btn-primary submit-btn" type="submit">Send enquiry <Send size={16}/></button>
             {submitted && <p className="form-note"><CheckCircle2 size={15}/> Your email app should open with the enquiry pre-filled. Please send it to complete your enquiry.</p>}
             <p className="privacy-note">By contacting us, you agree that we may use these details to respond to your enquiry. We do not add enquiry contacts to marketing lists without permission.</p>
