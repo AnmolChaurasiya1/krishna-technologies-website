@@ -190,8 +190,8 @@ function App() {
             <span className="section-kicker light">LET’S START A CONVERSATION</span>
             <h2>Have a campaign<br/>in mind?</h2>
             <p>Tell us a little about your organisation and what you’re looking to achieve. We’ll get back to you to discuss the next step.</p>
-            <div className="contact-detail"><span><Mail size={17}/></span><div><small>EMAIL US</small><b>hello@krishnaatechnologies.cloud</b></div></div>
-            <div className="contact-detail"><span><Globe2 size={17}/></span><div><small>WEBSITE</small><b>krishnaatechnologies.cloud</b></div></div>
+            <div className="contact-detail"><span><Mail size={17}/></span><div><small>EMAIL US</small><b>admin@krishnaatechnologies.cloud</b></div></div>
+            <div className="contact-detail"><span><Globe2 size={17}/></span><div><small>WEBSITE</small><b>https://krishnaatechnologies.cloud/</b></div></div>
             <p className="contact-small">Replace the contact details above with your verified business contact information before publishing.</p>
           </div>
           <form className="contact-form" onSubmit={submit}>
